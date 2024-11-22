@@ -44,7 +44,9 @@ function getRestaurantNameFromUrl(url) {
 
 function checkCrispyFish(data) {
     const contentDiv = document.getElementById("content");
+    const responseDiv = document.getElementById("response");
     contentDiv.innerHTML = ""; // Tyhjennä aiempi sisältö
+    responseDiv.innerHTML = ""; // Tyhjennä aiempi vastaus
 
     let found = false;
     let resultHtml = "";
@@ -67,18 +69,24 @@ function checkCrispyFish(data) {
                 found = true;
                 const restaurantName = getRestaurantNameFromUrl(ravintola.Ruoka_url || "");
                 resultHtml += `
-                <h2>${restaurantName}</h2>
-                <p>${ravintola.Ruoka.replace(/\n/g, "<br>")}</p>
+                <h2 class="ravintola">${restaurantName}</h2>
+                <p class="ruoka">${ravintola.Ruoka.replace(/\n/g, "<br>")}</p>
             `;
             }
         }
     });
 
+    // Päivitä KYLLÄ!/EI -vastaus ja taustaväri
     if (found) {
-        contentDiv.innerHTML = `<h1 class="yes">KYLLÄ!</h1>${resultHtml}`;
+        responseDiv.innerHTML = `<h1 class="yes">KYLLÄ!</h1>`;
+        document.body.style.backgroundColor = "green"; // Taustaväri vihreä
     } else {
-        contentDiv.innerHTML = `<h1 class="no">EI</h1>`;
+        responseDiv.innerHTML = `<h1 class="no">EI</h1>`;
+        document.body.style.backgroundColor = "red"; // Taustaväri punainen
     }
+
+    // Lisää ravintolat ja ruokalistat
+    contentDiv.innerHTML = resultHtml || `<p>Valitettavasti tietoja ei löytynyt.</p>`;
 
 }
 

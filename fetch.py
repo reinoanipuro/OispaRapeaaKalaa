@@ -14,7 +14,7 @@ r = requests.get(
 temp_file = 'C:/temp/OispaRapeaaKalaa/OispaRapeaaKalaa.tmp.json'
 final_file = 'C:/temp/OispaRapeaaKalaa/OispaRapeaaKalaa.json'
 
-with open(temp_file, 'w') as f:
+with open(temp_file, 'w', encoding='utf-8') as f:
     f.write(r.text)
 
 # Poista vanha tiedosto, jos se on olemassa

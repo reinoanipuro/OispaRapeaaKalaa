@@ -1,0 +1,70 @@
+/* KOKO SIVU */
+body {
+    font-family: Comic Sans MS, cursive;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* OTSIKKO */
+header {
+    background: #333;
+    color: #fff;
+    padding: 10px 15px;
+    text-align: center;
+}
+
+/* KOKO RUOKALISTA OSIO */
+.container {
+    margin: 20px auto;
+    max-width: 800px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* RAVINTOLAN NIMI */
+.ravintola {
+    margin: 0 0 10px 0;
+    color: #000000;
+}
+
+/* RUOKA OSUUS */
+.ruoka {
+    white-space: pre-wrap;
+    /* säilyttää rivinvaihdot */
+    background: #f9f9f9;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* KYLLÄ/ EI vastaukset */
+.yes {
+    color: rgb(239, 245, 239);
+    white-space: pre-wrap; /* säilyttää rivinvaihdot */
+   /* background: #f9f9f9; */
+    padding: 10px;
+    font-size: 3rem;
+    text-align: center;
+}
+
+.no {
+    color: rgb(249, 241, 241);
+    white-space: pre-wrap; /* säilyttää rivinvaihdot */
+    /* background: #f9f9f9; */
+    padding: 10px;
+    font-size: 3rem;
+    text-align: center;
+}
+
+/* Footer-osio */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px 10px;
+    font-size: 0.9rem;
+    margin-top: 20px;
+}
