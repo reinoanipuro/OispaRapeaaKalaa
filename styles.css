@@ -50,6 +50,15 @@ header {
     text-align: center;
 }
 
+/* Maskotti-kuvat */
+.kalle-kuva {
+    width: 200px;
+}
+
+.einari-kuva {
+    width: 200px;
+}
+
 .no {
     color: rgb(249, 241, 241);
     white-space: pre-wrap; /* säilyttää rivinvaihdot */
