@@ -80,14 +80,71 @@ function checkCrispyFish(data) {
     if (found) {
         responseDiv.innerHTML = `<h1 class="yes">KYLLÄ!</h1>`;
         document.body.style.backgroundColor = "green"; // Taustaväri vihreä
+        // Luo uusi Audio-objekti
+        const audio = new Audio('kyllä music.mp3');
+
+        // Aseta äänenvoimakkuus (valinnainen)
+        audio.volume = 0.5; // 50%
+
+        // Toista musiikki automaattisesti
+        audio.loop = true; // Toistetaan jatkuvasti
+        audio.play();
+        // Haetaan mykistyspainike
+        const muteButton = document.getElementById('muteButton');
+
+        // Alustetaan mykistystila
+        let isMuted = false;
+
+        // Mykistyspainikkeen toiminnallisuus
+        muteButton.addEventListener('click', () => {
+            if (isMuted) {
+                audio.muted = false; // Poista mykistys
+                muteButton.textContent = '🔊 Mykistä';
+            } else {
+                audio.muted = true; // Mykistä
+                muteButton.textContent = '🔇 Poista mykistys';
+            }
+            isMuted = !isMuted; // Vaihda mykistystila
+        });
     } else {
         responseDiv.innerHTML = `<h1 class="no">EI</h1>`;
         document.body.style.backgroundColor = "red"; // Taustaväri punainen
+        // Luo uusi Audio-objekti
+        const audio = new Audio('ei music.mp3');
+
+        // Aseta äänenvoimakkuus (valinnainen)
+        audio.volume = 0.5; // 50%
+
+        // Toista musiikki automaattisesti
+        audio.loop = true; // Toistetaan jatkuvasti
+        audio.play();
+        // Haetaan mykistyspainike
+        const muteButton = document.getElementById('muteButton');
+
+        // Alustetaan mykistystila
+        let isMuted = false;
+
+        // Mykistyspainikkeen toiminnallisuus
+        muteButton.addEventListener('click', () => {
+            if (isMuted) {
+                audio.muted = false; // Poista mykistys
+                muteButton.textContent = '🔊 Mykistä';
+            } else {
+                audio.muted = true; // Mykistä
+                muteButton.textContent = '🔇 Poista mykistys';
+            }
+            isMuted = !isMuted; // Vaihda mykistystila
+        });
     }
 
     // Lisää ravintolat ja ruokalistat
-    contentDiv.innerHTML = resultHtml || `<p>Valitettavasti tietoja ei löytynyt.</p>`;
-
+    
+    contentDiv.innerHTML = resultHtml
+    
+    if (!contentDiv.innerHTML.trim()) {
+        // Piilota, jos ei ole sisältöä
+        contentDiv.style.display = 'none';
+    }
 }
 
 // Lataa data heti sivun latautuessa
