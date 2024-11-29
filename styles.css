@@ -49,14 +49,21 @@ header {
     font-size: 3rem;
     text-align: center;
 }
+div img{
+    animation: linear;
+}
 
 /* Maskotti-kuvat */
 .kalle-kuva {
-    width: 200px;
+    width: 150px;
+    align-self:end;
 }
 
 .einari-kuva {
-    width: 200px;
+    width: 150px;
+    position: relative;
+    top: -160px;
+    right: -600px;
 }
 
 .no {
