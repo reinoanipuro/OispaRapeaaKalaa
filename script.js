@@ -136,7 +136,17 @@ function checkCrispyFish(data) {
             isMuted = !isMuted; // Vaihda mykistystila
         });
     }
-
+    
+    // Tarkasta Nettisivun tila ja näytä oikea maskotti
+    if (found) {
+        responseDiv.innerHTML = `<h1 class="yes">KYLLÄ!</h1>`;
+        document.getElementById('kalle').style.display = 'block'; // Näytä Kalle
+        document.getElementById('einari').style.display = 'none'; // Piilota Einari
+    } else {
+        responseDiv.innerHTML = `<h1 class="no">EI</h1>`;
+        document.getElementById('kalle').style.display = 'none'; // Piilota Kalle
+        document.getElementById('einari').style.display = 'block'; // Näytä Einari
+    }
     // Lisää ravintolat ja ruokalistat
     
     contentDiv.innerHTML = resultHtml
