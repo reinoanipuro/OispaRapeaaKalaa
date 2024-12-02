@@ -1,27 +1,41 @@
 <!DOCTYPE html>
 <html lang="fi">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Isoi juttui tulos</title>
-    <style>
-        body {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #f0f0f0;
-        }
-        h1 {
-            font-size: 3em;
-            color: #333;
-            text-align: center;
-        }
-    </style>
+    <title>Oispa rapeaa kalaa</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-    <h1>Isoi juttui tulos<br>Stay tuned</h1>
+    <header>
+        <!-- Mykistyspainike -->
+    <button id="muteButton">🔊 Mykistä</button>
+        <h1>Onko Rapeaa Kalaa?</h1>
+    </header>
+    <!-- Vastaus-osio -->
+    <div class="response" id="response">
+        <!-- KYLLÄ! tai EI -vastaus ilmestyy tänne -->
+    </div>
+
+    <!-- Maskottikuvat -->
+    <div class="kuvat">
+        <img id=kalle class=kalle-tanssii src="img/kalle-tanssii.gif" alt="Oispa Rapeaa Kalaa">
+        <img id=einari class=einari-kuva src="img/CrispySad.png" alt="Oispa Rapeaa Kalaa">
+    </div>
+
+    <!-- Ruokalistat -->
+    <div class="container" id="content">
+        <p>Ladataan ruokalistoja...</p>
+    </div>
+
+    <!-- Sivun alatunniste -->
+    <footer>
+        <p>&copy; 2024 Oispa Rapeaa Kalaa. Kaikki oikeudet pidätetään.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
+
 </html>

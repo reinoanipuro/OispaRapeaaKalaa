@@ -16,7 +16,8 @@ header {
 
 /* KOKO RUOKALISTA OSIO */
 .container {
-    margin: 20px auto;
+    margin: 25px auto;
+    margin-bottom: 140px;
     max-width: 800px;
     background: #fff;
     padding: 15px;
@@ -43,8 +44,9 @@ header {
 /* KYLLÄ/ EI vastaukset */
 .yes {
     color: rgb(239, 245, 239);
-    white-space: pre-wrap; /* säilyttää rivinvaihdot */
-   /* background: #f9f9f9; */
+    white-space: pre-wrap;
+    /* säilyttää rivinvaihdot */
+    /* background: #f9f9f9; */
     padding: 10px;
     font-size: 3rem;
     text-align: center;
@@ -52,7 +54,8 @@ header {
 
 .no {
     color: rgb(249, 241, 241);
-    white-space: pre-wrap; /* säilyttää rivinvaihdot */
+    white-space: pre-wrap;
+    /* säilyttää rivinvaihdot */
     /* background: #f9f9f9; */
     padding: 10px;
     font-size: 3rem;
@@ -62,9 +65,9 @@ header {
 /* Maskotti-kuvat */
 .kalle-tanssii {
     width: 250px;
-   display: block;
-   margin-left: auto;
-   margin-right: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .einari-kuva {
@@ -83,7 +86,7 @@ footer {
     font-size: 0.9rem;
     margin-top: 20px;
     position: fixed;
-   left: 0;
-   bottom: 0;
-   width: 100%;
+    left: 0;
+    bottom: 0;
+    width: 100%;
 }

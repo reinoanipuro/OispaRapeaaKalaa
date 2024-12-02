@@ -54,7 +54,8 @@ function checkCrispyFish(data) {
     const searchTerms = [
         "rapeaa kalaa",
         "rapeita kalapaloja",
-        "rapeaa yrttikalaa"
+        "rapeaa yrttikalaa",
+        "falafelpihvejä"
     ];
 
 
@@ -84,7 +85,7 @@ function checkCrispyFish(data) {
         const audio = new Audio('kyllä music.mp3');
 
         // Aseta äänenvoimakkuus (valinnainen)
-        audio.volume = 0.5; // 50%
+        audio.volume = 0.25; // 50%
 
         // Toista musiikki automaattisesti
         audio.loop = true; // Toistetaan jatkuvasti
@@ -113,7 +114,7 @@ function checkCrispyFish(data) {
         const audio = new Audio('ei music.mp3');
 
         // Aseta äänenvoimakkuus (valinnainen)
-        audio.volume = 0.5; // 50%
+        audio.volume = 0.25; // 50%
 
         // Toista musiikki automaattisesti
         audio.loop = true; // Toistetaan jatkuvasti
