@@ -50,21 +50,6 @@ header {
     text-align: center;
 }
 
-/* Maskotti-kuvat */
-.kalle-kuva {
-    width: 150px;
-    position: relative;
-    top: -160px;
-    right: -600px;
-}
-
-.einari-kuva {
-    width: 150px;
-    position: relative;
-    top: -160px;
-    right: -600px;
-}
-
 .no {
     color: rgb(249, 241, 241);
     white-space: pre-wrap; /* säilyttää rivinvaihdot */
@@ -72,6 +57,21 @@ header {
     padding: 10px;
     font-size: 3rem;
     text-align: center;
+}
+
+/* Maskotti-kuvat */
+.kalle-tanssii {
+    width: 250px;
+   display: block;
+   margin-left: auto;
+   margin-right: auto;
+}
+
+.einari-kuva {
+    width: 200px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 /* Footer-osio */
@@ -82,4 +82,8 @@ footer {
     padding: 15px 10px;
     font-size: 0.9rem;
     margin-top: 20px;
+    position: fixed;
+   left: 0;
+   bottom: 0;
+   width: 100%;
 }
