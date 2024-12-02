@@ -54,8 +54,7 @@ function checkCrispyFish(data) {
     const searchTerms = [
         "rapeaa kalaa",
         "rapeita kalapaloja",
-        "rapeaa yrttikalaa",
-        "falafelpihvejä"
+        "rapeaa yrttikalaa"
     ];
 
 
