@@ -94,10 +94,16 @@ function checkCrispyFish(data) {
         const muteButton = document.getElementById('muteButton');
 
         // Alustetaan mykistystila
-        let isMuted = false;
+        let isMuted = true;
+        let isPlaying = false;
 
         // Mykistyspainikkeen toiminnallisuus
         muteButton.addEventListener('click', () => {
+            if (!isPlaying) {
+                // Aloita musiikin soitto ensimmäisen klikkauksen yhteydessä
+                audio.play();
+                isPlaying = true;
+            }
             if (isMuted) {
                 audio.muted = false; // Poista mykistys
                 muteButton.textContent = '🔊 Mykistä';
