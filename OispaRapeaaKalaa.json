@@ -1,75 +1,75 @@
 {
  "Ravintola": [
   {
-   "Ruoka": "Paneroituja kukkakaali-wingsejä G, ILM, L, M, Veg\nCurrymajoneesia A, G, ILM, L, M, Veg\nBroilerinpaistia curry-smetanakastikeessa A, G, L\nTummaa riisiä *, G, L, M, Veg\nVihersalaattia, Bulgur-Granaattiomena salaattia, Sienisalaattia, Rosollia ja punajuurikermaa, Keitettyjä kananmunia, Sinappisilliä, Joulukinkkua ja Dijonsinappikastiketta, Herneitä ja luumua, Keitettyjä perunoita, Perunalaatikkoa, Porkkanalaatikkoa ja Lanttulaatikkoa, Paahdettua juuressärää, Paneroitua tofua (vegaaneille), Porkkanahummusta, Saaristolaisleipää ja talon sämpylöitä, Joulutorttuja, Luumu-piparkakkurahkaa, Glögiä ja pipareita\nKinkku-ananaspizzaa A, L",
+   "Ruoka": "Kreikkalaista tomaatti-kasvispastavuokaa *, A, G, ILM, L, M, Veg\nVegepyöryköitä A, ILM, L, M, Veg\nLime-yrttimajoneesia A, G, ILM, L, M, Veg\nBroileripataa Mexicali *, A, L, M, VS\nTummaa riisiä *, G, L, M, Veg\nJauhelihalasagnea *, A, L\nKanaa Kiovan tapaan (A,L,VS)\nCurrymajoneesi (A,L,M,VEG,G)\nVönerpannupizzaa A, ILM, L\nInkivääricoleslawta G, L, M, Veg\nHampurilaissämpylä A, L, M, Veg\nCrispy chicken G, L, M\nCurrymajoneesia A, G, ILM, L, M, Veg",
    "Ruoka_url": "https://www.unica.fi/ravintolat/Yliopisto/assarin-ullakko/"
   },
   {
-   "Ruoka": "Punajuuri-halloumilasagnettea A, ILM, VL\nPerinteistä jauhelihakastiketta *, A, L, M\nKeitettyjä perunoita *, A, G, ILM, L, M, Veg\nBroilerinuijia Jerk style *, G, L, M, VS\nChilijogurttia *, A, G, L\nTummaa riisiä *, G, L, M, Veg",
+   "Ruoka": "Kasviskroketteja *, G, ILM, L, M, Veg, VS\nHummuksella maustettua kauragurttia *, A, G, ILM, L, M, Veg, VS\nPaahdettua perunaa *, G, ILM, L, M, Veg\nJamaicalaista kanamakkarapataa *, A, ILM, L, M, VS\nPaahdettua perunaa *, G, ILM, L, M, Veg\nIntialaista jogurttikalaa *, A, G, L\nKeitettyjä perunoita *, A, G, ILM, L, M, Veg",
    "Ruoka_url": "https://www.unica.fi/ravintolat/Kupittaa/delica/"
   },
   {
-   "Ruoka": "Sisilialaista seitanpastaa *, A, ILM, L, M, Veg, VS\nRapeaa yrttikalaa *, A, ILM, L, M\nTartarjogurttia *, A, G, L\nPaahdettua perunaa *, G, ILM, L, M, Veg\nCrispy chicken G, L, M\nAiolia A, G, L, M, VS\nLohkoperunoita G, L, M, Veg",
+   "Ruoka": "Luomutofu-kookoscurrya *, A, G, ILM, L, M, Veg, VS\nTummaa riisiä *, G, L, M, Veg\nBroilerikiusausta *, A, G, L\nPaahdettua kirjolohta *, A, G, ILM, L, M\nHollandaisea A, G, L\nLämmintä perunasalaattia ja pikkelöityä punasipulia G, L, M, Veg\nSatokauden kasviksia G, L, M, Veg",
    "Ruoka_url": "https://www.unica.fi/ravintolat/Muut/unican-kulma/"
   },
   {
-   "Ruoka": "Sienillä ja pinaatilla täytettyjä paprikoita *, A, G, ILM, L\nChili-kermaviilikastiketta A, G, L\nRiisiä G, L, M, Veg\nRapea porsaanleike A, G, L, M\nChoronkastiketta A, G\nVoimuusia A, G, L\nUuniperunaa *, G, ILM, L, M, Veg\nSavulohitäytettä A, G, L\nHaudutettua punakaalia G, L, M, Veg\nValkosuklaamoussea ja marinoituja mansikoita (A,G)",
+   "Ruoka": "Talon parsakaali-mantelipihvejä *, A, ILM, L, M\nYrttijogurttia A, G, ILM, L\nPaahdettua perunaa *, G, ILM, L, M, Veg\nPannupizza, broileria BBQ ja fetaa A, VL, VS\nValkosipulia G, L, M, Veg, VS\nHerkuttelijan nautapataa *, A, G, L\nChilillä ja kuminalla paahdettua perunaa *, G, ILM, L, M, Veg\nPaahdettuja kasviksia G, L, M, Veg\nJouluinen pipari-kinuskimalja (A,L)",
    "Ruoka_url": "https://www.unica.fi/ravintolat/Kupittaa/deli-pharma/"
   },
   {
-   "Ruoka": "BBQ maustettua seitanpastaa ja rapeaa sipulia *, A, ILM, L, M, Veg, VS\nJauheliha-kaalilaatikkoa *, G, L, M\nPuolukkahilloa G, L, M, Veg\nPaahdettua kirjolohta *, A, G, ILM, L, M\nRuohosipulijogurttia *, A, G, ILM, L\nSavupaprikalla paahdettuja perunoita *, G, ILM, L, M, Veg, VS\nTarjolla laaja valikoima tuoreita kasviksia ja proteiineja.\nOmenapiirakkaa A, L\nKinuskikermavaahtoa A, G, L\nTalon maissipaneroitua broileria A, L, M\nAmerikkalaista chilimajoneesia A, G, L, M, Veg\nKaramellisoitua bataattia G, L, M, Veg\nSatokauden kasviksia G, L, M, Veg",
+   "Ruoka": "Punajuurikroketteja *, G, ILM, L, M, Veg\nBasilika-valkosipulijogurttia *, A, G, ILM, L, VS\nPaahdettua perunaa *, G, ILM, L, M, Veg\nRapeaa seitifilettä *, A, ILM, L, M\nTzatsiki-jogurttia *, A, G, L, VS\nPerunamuusia *, A, G, ILM, L\nJuustolla ja paprikalla täytetty broilerinfilee *, A, G, L\nYrtti-lohkoperunoita *, G, ILM, L, M, Veg\nTarjolla laaja valikoima tuoreita kasviksia ja proteiineja.\nMansikkamoussea A, L, M, Veg\nSaksanhirvikäristystä *, G, L, M\nPuolukkahilloa G, L, M, Veg\nPerunamuusia *, A, G, ILM, L\nSatokauden kasviksia G, L, M, Veg",
    "Ruoka_url": "https://www.unica.fi/ravintolat/Kupittaa/kisalli/"
   },
   {
-   "Ruoka": "Ruohosipulijogurttikastike A,G,L\nRapeaa yrttikalaa *, A, ILM, L, M\nPaahdettua perunaa *, G, ILM, L, M, Veg\nSisilialaista seitanpastaa *, A, ILM, L, M, Veg, VS\nBao bun, rapeaa kanaa, punakaalia ja chilimajoneesia A, L, VS\nLohkoperunoita G, L, M, Veg\nSavulohisalaatti A, G, ILM, L, M\nRuismurupaistosta ja mustikkaa A, L, M, Veg\nVaniljakastiketta A, G, L",
+   "Ruoka": "Broilerikiusausta *, A, G, L\nLuomutofu-kookoscurrya *, A, G, ILM, L, M, Veg, VS\nTummaa riisiä *, G, L, M, Veg\nPaahdettua kirjolohta *, A, G, ILM, L, M\nHollandaisea A, G, L\nLämmintä perunasalaattia ja pikkelöityä punasipulia G, L, M, Veg\nSatokauden kasviksia G, L, M, Veg\nChilillä maustettu katkarapusalaatti *, A, G, L, M\nSuklaakiisseliä A, G, L\nKermavaahtoa A, G, L",
    "Ruoka_url": "https://www.unica.fi/ravintolat/Kupittaa/linus/"
   },
   {
-   "Ruoka": "Tomaatti-vuohenjuustokastiketta *, A, G, ILM, L, VS\nLuomutäysjyväpastaa *, A, ILM, L, M, Veg\nBBQ maustettua seitankastiketta (L, M, Veg)\nLuomutäysjyväpastaa (L, M, Veg)\nFenkolilla ja basilikalla maustettua broileripastaa *, A, L\nUunimakkara sipuli-juustotäytteellä A, G, L\ntai lihapyöryköitä (L, M)\nPerunamuusia *, A, G, ILM, L\nMango-panna cottaa (L, G)",
+   "Ruoka": "Punajuurikroketteja *, G, ILM, L, M, Veg\nBasilika-valkosipulijogurttia (*, A, G, ILM, L, VS)\nPaahdettua perunaa *, G, ILM, L, M, Veg\nSoijalla terästettyä Ratatouillea (sis. soijarouhetta) *, A, G, ILM, L, M, Veg, VS\nTummaa riisiä *, G, L, M, Veg\nPossua soija-inkiväärikastikkeessa *, A, G, L, M, VS\nTummaa riisiä *, G, L, M, Veg\nRapeaa seitifilettä *, A, ILM, L, M\nBasilika-valkosipulijogurttia (*, A, G, ILM, L, VS)\nPaahdettua perunaa *, G, ILM, L, M, Veg\nLämmintä leipäjuustoa & kinuskikermaa (A, G, L)",
    "Ruoka_url": "https://www.unica.fi/ravintolat/Yliopisto/Macciavelli/"
   },
   {
-   "Ruoka": "Härkislasagnea *, A, ILM, L, VS\nKikherne tikkamasala (*, A, ILM, L, VEG, VS)\nTummaa riisiä *, G, L, M, Veg\nSavupalvikastiketta ja aurinkokuivattua tomaattia *, A, L\nTalon lihamureketta kermakastikkeessa (A, L)\nPersiljaperunoita *, A, G, ILM, L, M, Veg\nRosmariini paahdettua broilerinfileetä *, G, L, M\nCurrykastike (L, G)\nLämmintä perunasalaattia ja pikkelöityä punasipulia G, L, M, Veg\nSatokauden kasviksia G, L, M, Veg\nPäivän sosekeitto (*, L, G)\nMonipuolinen salaattipöytä, kokoa itse ja maksat vain siitä mitä otat.\nUuniomenaa G, L, M, Veg\nVaniljakastiketta A, G, L",
+   "Ruoka": "Välimeren halloumipiirakkaa A, ILM, VS\nJeeralla ja korianterilla maustettua vönerpataa *, A, ILM, L, M, Veg, VS\nTummaa riisiä *, G, L, M, Veg\nBroilerinugetteja A, L, M\nAiolia A, G, L, M, VS\nPaahdettua perunaa *, G, ILM, L, M, Veg\nMakkarakastike (*, A, G, L)\nKanaa Kiovan tapaan A, L, VS\nSitruuna-ruohosipulimajoneesia A, G, L, M\nMaalaislohkoperunoita G, ILM, L, M, Veg\nSatokauden kasviksia G, L, M, Veg\nMaa-artisokkakeitto ja raejuustoa (*, L, G)\nMonipuolinen salaattipöytä, kokoa itse ja maksat vain siitä mitä otat.\nSuklaamoussea (L)",
    "Ruoka_url": "https://www.unica.fi/ravintolat/Yliopisto/galilei/"
   },
   {
-   "Ruoka": "Sienillä ja pinaatilla täytettyjä paprikoita *, A, G, ILM, L\nChilijogurttia *, A, G, L\nYrttipaahdettua perunaa *, G, ILM, L, M, Veg\nRiisipuuroa A, G, L\nRusinakeittoa G, L, M, Veg\nOmenaa G, L, M, Veg\nPunajuuripihvejä *, G, ILM, L, M, Veg\nBasilika-sitruunagurttia *, A, G, ILM, L, M, Veg\nKeitettyjä perunoita *, A, G, ILM, L, M, Veg\nTäyteläistä kalapataa *, A, G, ILM, L, VS\nKeitettyjä perunoita *, A, G, ILM, L, M, Veg",
+   "Ruoka": "Kantarellirisottoa A, G, L\nPaahdettuja siemeniä G, L, M, Veg\nMadras Tofu *, A, G, ILM, L, M, Veg, VS\nTummaa riisiä *, G, L, M, Veg\nRapeita kalapuikkoja *, A, L, M\nTillijogurttia *, A, G, ILM, L\nKeitettyjä perunoita *, A, G, ILM, L, M, Veg",
    "Ruoka_url": "https://www.unica.fi/ravintolat/taidekampus/Sigyn/"
   },
   {
-   "Ruoka": "Shotit: tyrniomena (G, Veg) tai mustaherukkamansikka (G, Veg)\nProtskut: tex-mex-kasvispyörykkä (G, Veg) tai leipäjuusto (G, L)\nYrttiperunasalaatti (G, Veg)\nJeera-porkkanat (G, Veg)\nPaahdettua timjami-punajuurta (G, Veg)\nCantaloupe-meloni (G, Veg)\nPaprikaomenasalaatti (G, Veg)\nKauden salaattisekoitusta G, L, M, Veg\nPikkelöityä fenkolia G, L, M, Veg\nMarinoitua punasipulia G, L, M, Veg\nSitruunalla maustettua hummusta A, G, L, M, Veg, VS\nArtisokka-tomaattilevitettä G, L, M, Veg\nParsakaalimunakasta A, G, L\nPapu-ananas-mangosalaattia G, L, M, Veg\nViininlehtikääryleitä A, G, L, M, Veg\nSiitakesieniä, seesamia ja soijaa A, G, L, M, Veg\nCouscous-punajuurisalaattia A, L, M, Veg\nJuuressosekeittoa (*, A, ILM, L, M, Veg)\nPaahdettuja kasviksia (G, Veg)\nBriossi BRG, paahdettua halloumia ja kukkakaalia, kevätsipulia (A, L, VS)\nPaneroitua kampelaa, tartar-kastiketta, lohkoperunaa, hernepyreetä, sitruunaa (A, L, M)",
+   "Ruoka": "Lämmin omenashotti (G, VEG)\nPaahdettua rustiikkista rosollia (A, G, VEG)\nPiparjuuri-kauravaahtoa (A, G, VEG)\nMakeaa ruusukaalia & kvinoaa (A, G, VEG)\nPikkelöityä punakaalia (A, G, VEG)\nTeriyaki-sieniä (A, G, VEG)\nCous cous-taatelisalaattia (A, G, VEG)\nGraavattua munakoisoa (A, G, VEG)\nPunajuuri-puolukkapikkelsiä (A, G, VEG)\nPikkiksen porkkalaa (A, G, VEG)\nAppelsiini-rosmariinitofua (A, G, VEG)\nSinappista seitania (A, VEG)\nHerneitä (A, G, VEG)\nVegaanista saaristolaisleipää (A, VEG)\nSitruunahummusta (A, G, VEG)\nJouluomenaa\nVegaanista maustekakkua (A, L, M, VEG)\nRiisipuuroa (A, G, VEG) HUOM! joukossa yksi MANTELI!!\nBataattilooraa (A, G, VEG)\nTillipottua (A, G, VEG)",
    "Ruoka_url": "https://www.unica.fi/ravintolat/Muut/piccu-maccia/"
   },
   {
-   "Ruoka": "Chili sin carnea *, A, ILM, L, M, Veg\nTummaa riisiä *, G, L, M, Veg\nJauhelihalasagnette (A, L, VS)",
+   "Ruoka": "Juurespyöryköitä *, A, G, ILM, L, M\nPaahdettua perunaa *, G, ILM, L, M, Veg\nTzatsiki-jogurttia *, A, G, L, VS\nRapeat kalapalat (*, A, ILM, L, M)\nTzatsiki-jogurttia (*, A, G, L, VS)\nPaahdettua perunaa (*, G, ILM, L, M, Veg)",
    "Ruoka_url": "https://www.unica.fi/ravintolat/Yliopisto/monttu-ja-mercatori/"
   },
   {
-   "Ruoka": "Murg Makhani -broileria mausteisessa tomaatti-kermakastikkeessa A, G, L, VS\nPippuripaahdettuja perunoita G, ILM, L, M, Veg\nKaali-jauhelihalaatikkoa *, G, L, M\nSyyssadon puolukkaa G, L, M, Veg\nMaa-artisokkakeittoa A, G, L\nSatokauden kasviksia G, L, M, Veg",
+   "Ruoka": "Perinteistä jauhelihalasagnea A, L, VS\nTalon juurespihvejä *, A, G, ILM, L, M, VS\nKurkkukermaviilikastiketta A, G, ILM, L\nRaejuustoa A, G, L\nTomaattikeittoa *, A, ILM, L\nSäräjuureksia G, L, M",
    "Ruoka_url": "https://www.unica.fi/ravintolat/Muut/puutorin-nurkka/"
   },
   {
-   "Ruoka": "Luomuohrasuurimopuuroa *, A, ILM\nVadelmahilloa A, G, L, M, Veg\nKurpitsasosekeittoa *, A, G, ILM, L, M, Veg, VS\nHarissalla marinoituja kikherneitä A, G, ILM, L, M, Veg\nBroileri-kookoskeittoa A, ILM, L, M, VS",
+   "Ruoka": "Riisipuuroa *, A, G, ILM, L\nLuumu-rusinakeittoa G, L, M, Veg\nTomaattikeittoa (A,L,G,M,VEG)\nBasilika-soijagurttikastiketta A, G, ILM, L, M, Veg\nBorssikeitto ja smetanaa A, G, L",
    "Ruoka_url": "https://www.unica.fi/ravintolat/Muut/fabrik-cafe/"
   },
   {
-   "Ruoka": "Talon maissipaneroitua broileria A, L, M\nAmerikkalaista chilimajoneesia A, G, L, M, Veg\nKaramellisoitua bataattia G, L, M, Veg\nSatokauden kasviksia G, L, M, Veg",
+   "Ruoka": "Saksanhirvikäristystä *, G, L, M\nPuolukkahilloa G, L, M, Veg\nPerunamuusia *, A, G, ILM, L\nSatokauden kasviksia G, L, M, Veg",
    "Ruoka_url": "https://www.unica.fi/ravintolat/henkilostoravintolat/kaivomestari/"
   },
   {
-   "Ruoka": "Rapeaa yrttikalaa *, A, ILM, L, M\nTartarjogurttia *, A, G, L\nSisilialaista seitanpastaa *, A, ILM, L, M, Veg, VS\nBao bun, rapeaa kanaa, punakaalia ja chilimajoneesia A, L, VS",
+   "Ruoka": "Luomutofu-kookoscurrya *, A, G, ILM, L, M, Veg, VS\nPaahdettua kirjolohta *, A, G, ILM, L, M\nHollandaisea A, G, L\nLämmintä perunasalaattia ja pikkelöityä punasipulia G, L, M, Veg\nSatokauden kasviksia G, L, M, Veg\nKinkkukiusausta (A, L, G)",
    "Ruoka_url": "https://www.unica.fi/ravintolat/Kupittaa/dental/"
   },
   {
-   "Ruoka": "Jauhelihapihvejä A, G, L, M\nMausteista sinappikastiketta A, G, ILM, L, VS\nSeitiä smetanakastikkeessa *, A, G, L\nJuusto-pinaattitäytteinen broilerinfileetasku *, A, G, L\nAiolia A, G, L, M, VS\nMausteista linssisosekeittoa *, A, G, ILM, L, M, Veg, VS\nToscapiirakkaa A, L\nVaniljakermavaahtoa A, G, L\nToscapiirakkaa A, L\nVaniljakermavaahtoa A, G, L",
+   "Ruoka": "TALON MAKUNYSTYRÖITÄ HEMMOTTELEVA KESKIVIIKKOBUFFA\nRunsas salaattipöytä itseleivottuine sämpylöineen, jauheliha-aurajuustovuokaa, tonnikalarisottoa, soijarouhe-aurajuustovuokaa, broileria currykastikkeessa ym.\nJälkiruuaksi maistuvaista Löfbergsin kahvia!\nMansikkamoussea A, G, L",
    "Ruoka_url": "https://www.unica.fi/ravintolat/henkilostoravintolat/ruokakello/"
   },
   {
-   "Ruoka": "Uuniperunaa *, G, ILM, L, M, Veg\nKatkaraputäyte Skagen A, G, L, M, VS\nKinkkutäytettä A, G, L\nChili con vege *, A, ILM, L, M, Veg, VS\nPerunapaistosta (Veg, G)\nKermaista kirjolohikeittoa A, G, ILM, L\nSaaristolaisleipä A\nPaahdettuja kasviksia G, L, M, Veg",
+   "Ruoka": "Perunamuusia *, A, G, ILM, L\nPorsaan pihvejä pippurikermakastikkeessa (L, G)\nKermaista savuriistakiusausta A, G, L\nSyyssadon puolukkaa G, L, M, Veg\nPinaattikeittoa ja kananmuna (L, G)\nHöyrytettyä kukkakaalia A, G, L",
    "Ruoka_url": "https://www.unica.fi/ravintolat/henkilostoravintolat/kaffeli/"
   },
   {
-   "Ruoka": "BBQ maustettua seitanpastaa ja rapeaa sipulia *, A, ILM, L, M, Veg, VS\nJauheliha-kaalilaatikkoa *, G, L, M\nTalon maissipaneroitua broileria A, L, M\nAmerikkalaista chilimajoneesia A, G, L, M, Veg\nKaramellisoitua bataattia G, L, M, Veg\nSatokauden kasviksia G, L, M, Veg\nOmenapiirakkaa A, L\nKinuskikermavaahtoa A, G, L",
+   "Ruoka": "Rapeaa seitifilettä *, A, ILM, L, M\nTzatsiki-jogurttia *, A, G, L, VS\nPerunamuusia *, A, G, ILM, L\nSaksanhirvikäristystä *, G, L, M\nPerunamuusia *, A, G, ILM, L\nSatokauden kasviksia G, L, M, Veg\nMansikkamoussea (A, G, L)",
    "Ruoka_url": "https://www.unica.fi/ravintolat/henkilostoravintolat/lemminkainen/"
   }
  ]
