@@ -12,7 +12,7 @@ rss_urls = [
 ]
 
 # Määritellään avainsanat, joita etsitään
-keywords = ["rapeaa kalaa"] #, "rapeita kalapaloja", "rapeaa yrttikalaa", "rapeaa seitifilettä"]
+keywords = ["rapeaa kalaa", "rapeita kalapaloja", "rapeaa yrttikalaa", "rapeaa seitifilettä"]
 # Funktio, joka poimii ravintolan nimen URL:sta ja muotoilee sen oikein
 def get_restaurant_name(url):
     path = urlparse(url).path
@@ -33,6 +33,8 @@ content_div = soup.find("div", id="content")
 if content_div:
     content_div.clear()  # Poistaa vanhan sisällön, jotta voidaan lisätä uudet tiedot
 
+    found = False
+
     # Käydään läpi RSS-syötteet
     for rss_url in rss_urls:
         feed = feedparser.parse(rss_url)
@@ -51,11 +53,14 @@ if content_div:
                 """
                 
                 content_div.append(BeautifulSoup(item_html, "html.parser"))
-
-    # Tallenna päivitetty HTML-tiedosto
     
+    if not found:
+        no_results_html = "<p style='text-align: center;'>Tänään ei loiskahda, mutta huomenna voi taas kalat tiristä pannulla!</p>"
+        content_div.append(BeautifulSoup(no_results_html, "html.parser"))
+
     with open("index2.html", "w", encoding="utf-8") as f:
         f.write(str(soup))
+    
 
 # Luodaan script.js tiedosto, joka käsittelee found-muuttujaa
 with open("skripti.js", "w", encoding="utf-8") as js_file:
