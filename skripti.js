@@ -1,6 +1,6 @@
 
         
-let found = true;
+let found = false;
 
 
 const responseDiv = document.getElementById("response");
