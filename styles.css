@@ -16,7 +16,7 @@ header {
     justify-content: space-between; /* Asetetaan sisällöt vasempaan ja oikeaan reunaan */
     align-items: center; /* Asettaa sisällön vasempaan reunaan */
     position: relative;
-  
+
 }
 
 .header-image {
@@ -26,6 +26,20 @@ header {
   justify-content: flex-start; /* Asettaa sisällön vasempaan reunaan */
 }
 
+header h1 {
+    flex-grow: 1;
+    text-align: center;
+    margin: 0;
+}
+
+.mykistys {
+    font-size: 16px;
+    padding: 5px 10px;
+    width: 150px;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+}
 
 /* KOKO RUOKALISTA OSIO */
 .container {
