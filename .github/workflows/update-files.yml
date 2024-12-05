@@ -2,7 +2,6 @@ name: Päivitä tiedostot
 
 on:
   schedule:
-    # Ajoitetaan päivittäiseksi (klo 06:00 UTC)
     - cron: "* * * * *"
  
 
