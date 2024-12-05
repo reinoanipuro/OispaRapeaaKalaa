@@ -1,0 +1,42 @@
+name: Päivitä tiedostot
+
+on:
+  schedule:
+    # Ajoitetaan päivittäiseksi (klo 00:00 UTC)
+    - cron: "0 6 * * *"
+  workflow_dispatch: # Mahdollistaa manuaalisen ajon
+
+jobs:
+  update-files:
+    runs-on: ubuntu-latest
+
+    steps:
+    # 1. Kloonaa repository
+    - name: Checkout repository
+      uses: actions/checkout@v3
+
+    # 2. Asenna Python
+    - name: Setup Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.9'
+
+    # 3. Asenna riippuvuudet (jos tarvitaan)
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+
+
+    # 4. Suorita Python-skripti
+    - name: Run Python script
+      run: python parseapi.py
+
+    # 5. Lisää muutokset
+    - name: Commit and push changes
+      run: |
+        git config user.name "github-actions[bot]"
+        git config user.email "github-actions[bot]@users.noreply.github.com"
+        git add .
+        git commit -m "Päivitetään tiedostot automaattisesti [skip ci]" || echo "Ei muutoksia commitattavana"
+        git push origin version2
