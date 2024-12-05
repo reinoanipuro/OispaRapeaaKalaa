@@ -25,7 +25,7 @@ def get_restaurant_name(url):
 found = False
 
 # Lataa HTML-tiedosto, joka sisältää div id="content"
-with open("index2.html", "r", encoding="utf-8") as f:
+with open("secret.html", "r", encoding="utf-8") as f:
     soup = BeautifulSoup(f, "html.parser")
 
 # Etsi 'content' div, johon lisätään uudet tiedot
@@ -58,7 +58,7 @@ if content_div:
         no_results_html = "<p style='text-align: center;'>Tänään ei loiskahda, mutta huomenna voi taas kalat tiristä pannulla!</p>"
         content_div.append(BeautifulSoup(no_results_html, "html.parser"))
 
-    with open("index2.html", "w", encoding="utf-8") as f:
+    with open("secret.html", "w", encoding="utf-8") as f:
         f.write(str(soup))
     
 
