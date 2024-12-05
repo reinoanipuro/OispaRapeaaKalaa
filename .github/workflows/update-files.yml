@@ -3,7 +3,7 @@ name: Päivitä tiedostot
 on:
   schedule:
     # Ajoitetaan päivittäiseksi (klo 06:00 UTC)
-    - cron: "58 18 * * *"
+    - cron: "05 17 * * *"
   workflow_dispatch: # Mahdollistaa manuaalisen ajon
 
 jobs:
