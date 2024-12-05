@@ -39,4 +39,4 @@ jobs:
         git config user.email "github-actions[bot]@users.noreply.github.com"
         git add .
         git commit -m "Päivitetään tiedostot automaattisesti [skip ci]" || echo "Ei muutoksia commitattavana"
-        git push origin version2
+        git push origin master
