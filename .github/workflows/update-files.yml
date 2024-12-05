@@ -35,8 +35,8 @@ jobs:
     # 5. Lisää muutokset
     - name: Commit and push changes
       run: |
-        git config --local user.name reinoanipuro
-        git config --local user.email "reino.anipuro04@gmail.com"
+        git config user.name "github-actions[bot]"
+        git config user.email "github-actions[bot]@users.noreply.github.com"
         git add .
         git commit -m "Päivitetään tiedostot automaattisesti [skip ci]" || echo "Ei muutoksia commitattavana"
-        git push origin master
+        git push https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git HEAD:master
