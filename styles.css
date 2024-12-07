@@ -13,32 +13,22 @@ header {
     padding: 10px 15px;
     text-align: center;
     display: flex;
-    justify-content: space-between; /* Asetetaan sisällöt vasempaan ja oikeaan reunaan */
-    align-items: center; /* Asettaa sisällön vasempaan reunaan */
+    justify-content: space-between;
+    align-items: center;
     position: relative;
-
 }
 
 .header-image {
-  width: 70px; /* Kuvan leveys */
-  height: auto; /* Kuvan korkeus säilyy mittasuhteessa */
-  margin-right: 15px; /* Etäisyys kuvan ja tekstin välillä */
-  justify-content: flex-start; /* Asettaa sisällön vasempaan reunaan */
+    width: 70px;
+    height: auto;
+    margin-right: 15px;
 }
 
-header h1 {
-    flex-grow: 1;
-    text-align: center;
-    margin: 0;
-}
-
-.mykistys {
+.mute {
+    padding: 10px;
     font-size: 16px;
-    padding: 5px 10px;
-    width: 150px;
-    text-align: center;
-    white-space: nowrap;
-    overflow: hidden;
+    background: #3e3838;
+    border-radius: 8px;
 }
 
 /* KOKO RUOKALISTA OSIO */
@@ -53,57 +43,33 @@ header h1 {
 }
 
 /* RAVINTOLAN NIMI */
-.ravintola {
-    margin: 0 0 10px 0;
-    color: #000000;
+.menu-item h2 {
+    text-align: center;
+    margin: 10px 0;
 }
 
-/* RUOKA OSUUS */
-.ruoka {
-    white-space: pre-wrap;
-    /* säilyttää rivinvaihdot */
-    background: #f9f9f9;
-    padding: 10px;
-    border: 1px solid #ddd;
-    border-radius: 5px;
+.menu-item p {
+    text-align: center;
+    font-size: larger;
+    margin: 10px 0;
 }
 
 /* KYLLÄ/ EI vastaukset */
-.yes {
-    color: rgb(239, 245, 239);
-    white-space: pre-wrap;
-    /* säilyttää rivinvaihdot */
-    /* background: #f9f9f9; */
-    padding: 10px;
-    font-size: 3rem;
-    text-align: center;
-    margin: 0;
-}
-
+.yes,
 .no {
-    color: rgb(249, 241, 241);
-    white-space: pre-wrap;
-    /* säilyttää rivinvaihdot */
-    /* background: #f9f9f9; */
-    padding: 10px;
     font-size: 3rem;
     text-align: center;
+    padding: 10px;
+    color: white;
 }
 
 /* Maskotti-kuvat */
-.kalle-tanssii {
+.kalle-tanssii,
+.einari-kuva {
     width: 250px;
     display: block;
     margin-left: auto;
     margin-right: auto;
-}
-
-.einari-kuva {
-    width: 200px;
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-    padding-bottom: 15rem;
 }
 
 /* Footer-osio */
@@ -111,12 +77,9 @@ footer {
     background: #333;
     color: #fff;
     text-align: center;
-    padding-top: 15px;
-    padding-bottom: 15px;
+    padding: 15px 0;
     font-size: 0.9rem;
-    margin-top: 20px;
     position: relative;
     bottom: 0;
     width: 100%;
 }
-

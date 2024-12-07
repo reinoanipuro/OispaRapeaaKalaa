@@ -1,88 +1,50 @@
-
         
 let found = false;
 
 
+// Alustetaan muuttujat
 const responseDiv = document.getElementById("response");
-responseDiv.innerHTML = ""; // Tyhjennä aiempi vastaus
+const muteButton = document.getElementById('muteButton');
+const kalleImage = document.getElementById('kalle');
+const einariImage = document.getElementById('einari');
 
-// Muutetaan sivun tyyliä sen mukaan, löytyikö hakusanoja
-if (found) {
-    document.body.style.backgroundColor = "green";  // Taustaväri vihreäksi, jos löytyi
-    responseDiv.innerHTML = `<h1 class="yes">KYLLÄ!</h1>`;
+// Tyhjennetään aiempi vastaus
+responseDiv.innerHTML = "";
 
-    document.getElementById('kalle').style.display = 'block'; // Näytä Kalle
-    document.getElementById('einari').style.display = 'none'; // Piilota Einari
-
-    const audio = new Audio('kyllä music.mp3');
-
-        // Aseta äänenvoimakkuus (valinnainen)
-        audio.volume = 0.25; // 50%
-
-        // Toista musiikki automaattisesti
-        audio.loop = true; // Toistetaan jatkuvasti
-        audio.play();
-        // Haetaan mykistyspainike
-        const muteButton = document.getElementById('muteButton');
-
-        // Alustetaan mykistystila
-        let isMuted = true;
-        let isPlaying = false;
-
-        // Mykistyspainikkeen toiminnallisuus
-        muteButton.addEventListener('click', () => {
-            if (!isPlaying) {
-                // Aloita musiikin soitto ensimmäisen klikkauksen yhteydessä
-                audio.play();
-                isPlaying = true;
-            }
-            if (isMuted) {
-                audio.muted = false; // Poista mykistys
-                muteButton.textContent = '🔊 Mykistä';
-            } else {
-                audio.muted = true; // Mykistä
-                muteButton.textContent = '🔇 Poista mykistys';
-            }
-            isMuted = !isMuted; // Vaihda mykistystila
-});
-} else {
-    document.body.style.backgroundColor = "red";  // Taustaväri punaiseksi, jos ei löytynyt
-    responseDiv.innerHTML = `<h1 class="no">EI</h1>`;
-    document.getElementById('kalle').style.display = 'none'; // Piilota Kalle
-    document.getElementById('einari').style.display = 'block'; // Näytä Einari
-
-    // Luo uusi Audio-objekti
-    const audio = new Audio('ei music.mp3');
-
-    // Aseta äänenvoimakkuus (valinnainen)
-    audio.volume = 0.25; // 50%
-
-    // Toista musiikki automaattisesti
-    audio.loop = true; // Toistetaan jatkuvasti
+// Musiikin asetukset ja toisto
+const playAudio = (src, isMuted, volume = 0.25) => {
+    const audio = new Audio(src);
+    audio.volume = volume;
+    audio.loop = true;
+    audio.muted = isMuted;
     audio.play();
-    // Haetaan mykistyspainike
-    const muteButton = document.getElementById('muteButton');
 
-    // Alustetaan mykistystila
-    let isMuted = false;
-    let isPlaying = false;
-
-    // Mykistyspainikkeen toiminnallisuus
+    // Mykistysnapin toiminnallisuus
     muteButton.addEventListener('click', () => {
-        if (!isPlaying) {
-            // Aloita musiikin soitto ensimmäisen klikkauksen yhteydessä
-            audio.play();
-            isPlaying = true;
-        }
-        if (isMuted) {
-            audio.muted = false; // Poista mykistys
-            muteButton.textContent = '🔊 Mykistä';
-        } else {
-            audio.muted = true; // Mykistä
-            muteButton.textContent = '🔇 Poista mykistys';
-        }
-        isMuted = !isMuted; // Vaihda mykistystila
+        audio.muted = !audio.muted; // Vaihdetaan mykistystila
+        muteButton.textContent = audio.muted ? '🔇' : '🔊'; // Vaihdetaan mykistysnappi
     });
-}
+
+    return audio;
+};
+
+// Asetetaan taustaväri ja vastauksen teksti
+const setResponse = (isFound) => {
+    if (isFound) {
+        document.body.style.backgroundColor = "green";  // Taustaväri vihreäksi, jos löytyi hakusana
+        responseDiv.innerHTML = `<h1 class="yes">KYLLÄ!</h1>`;  // Näytetään KYLLÄ!
+        kalleImage.style.display = 'block';  // Näytetään Kalle
+        einariImage.style.display = 'none';  // Piilotetaan Einari
+        return playAudio('kyllä music.mp3', true);  // Soitetaan KYLLÄ-musiikki
+    } else {
+        document.body.style.backgroundColor = "red";  // Taustaväri punaiseksi, jos ei löytynyt
+        responseDiv.innerHTML = `<h1 class="no">EI</h1>`;  // Näytetään EI!
+        kalleImage.style.display = 'none';  // Piilotetaan Kalle
+        einariImage.style.display = 'block';  // Näytetään Einari
+        return playAudio('ei music.mp3', true);  // Soitetaan EI-musiikki
+    }
+};
+
+let audio = setResponse(found);
 
     

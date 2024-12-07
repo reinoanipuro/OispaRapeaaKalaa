@@ -1,26 +1,34 @@
 <!DOCTYPE html>
+
 <html lang="fi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sivua työstetään</title>
-    <style>
-        body {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #f0f0f0;
-        }
-        h1 {
-            color: #333;
-            font-size: 2.5rem;
-        }
-    </style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Oispa rapeaa kalaa</title>
+<link href="styles.css" rel="stylesheet"/>
+<link href="img/rapealogo.png" rel="icon"/>
 </head>
 <body>
-    <h1>Sivua työstetään tällä hetkellä...</h1>
+<header>
+<img alt="Rapea Logo" class="header-image" src="img/rapealogovalkoinen.png"/>
+<h1>Onko Rapeaa Kalaa?</h1>
+<button class="mute" id="muteButton">🔇</button>
+</header>
+<!-- Vastaus-osio -->
+<div class="response" id="response">
+<!-- KYLLÄ! tai EI -vastaus ilmestyy tänne -->
+</div>
+<!-- Maskottikuvat -->
+<div class="kuvat">
+<img alt="Oispa Rapeaa Kalaa" class="kalle-tanssii" id="kalle" src="img/kalle-tanssii.gif" style="display:none;"/>
+<img alt="Oispa Rapeaa Kalaa" class="einari-kuva" id="einari" src="img/CrispySad.png" style="display:none;"/>
+</div>
+<!-- Ruokalistat -->
+<div class="container" id="content"><p style="text-align: center;">Tänään ei loiskahda, mutta huomenna voi taas kalat tiristä pannulla!</p></div>
+<!-- Sivun alatunniste -->
+<footer>
+<p>© 2024 Oispa Rapeaa Kalaa. Kaikki oikeudet pidätetään.</p>
+</footer>
+<script src="skripti.js"></script>
 </body>
 </html>
