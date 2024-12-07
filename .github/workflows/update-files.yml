@@ -2,7 +2,7 @@ name: Päivitä tiedostot
 
 on:
   schedule:
-    - cron: "0 5 * * *"
+    - cron: "0 4 * * *"
   workflow_dispatch:
  
 
@@ -30,7 +30,7 @@ jobs:
 
     # 4. Suorita Python-skripti
     - name: Run Python script
-      run: python parseapi.py
+      run: python rss_menu_parser.py
 
     # 5. Lisää muutokset
     - name: Commit and push changes
