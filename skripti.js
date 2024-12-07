@@ -1,4 +1,6 @@
-let found = false;  // Aseta tämä arvo joko true tai false riippuen siitä, löytyikö hakusana
+        
+let found = false;
+
 
 // Alustetaan muuttujat
 const responseDiv = document.getElementById("response");
@@ -9,60 +11,40 @@ const einariImage = document.getElementById('einari');
 // Tyhjennetään aiempi vastaus
 responseDiv.innerHTML = "";
 
-// Alustetaan muuttuja äänen toistamiseen
-let audio;
-let isMuted = true;  // Aluksi ääni on mykistetty
-let isPlaying = false;
-
-// Funktio äänen toistoon ja mykistämiseen
-const playAudio = (src) => {
-    // Luodaan audioobjekti
-    audio = new Audio(src);
-    audio.volume = 0.25;
+// Musiikin asetukset ja toisto
+const playAudio = (src, isMuted, volume = 0.25) => {
+    const audio = new Audio(src);
+    audio.volume = volume;
     audio.loop = true;
-    audio.muted = isMuted;  // Määritellään, onko ääni mykistetty vai ei
-    audio.play().catch((error) => {
-        console.log("Virhe äänen toistossa: ", error);  // Virheenkäsittely
+    audio.muted = isMuted;
+    audio.play();
+
+    // Mykistysnapin toiminnallisuus
+    muteButton.addEventListener('click', () => {
+        audio.muted = !audio.muted; // Vaihdetaan mykistystila
+        muteButton.textContent = audio.muted ? '🔇' : '🔊'; // Vaihdetaan mykistysnappi
     });
+
+    return audio;
 };
 
-// Funktio, joka määrittää sivun vastauksen ja värit
+// Asetetaan taustaväri ja vastauksen teksti
 const setResponse = (isFound) => {
     if (isFound) {
-        document.body.style.backgroundColor = "green";  // Taustaväri vihreäksi, jos hakusana löytyi
+        document.body.style.backgroundColor = "green";  // Taustaväri vihreäksi, jos löytyi hakusana
         responseDiv.innerHTML = `<h1 class="yes">KYLLÄ!</h1>`;  // Näytetään KYLLÄ!
         kalleImage.style.display = 'block';  // Näytetään Kalle
-        einariImage.style.display = 'none'; // Piilotetaan Einari
-        playAudio('kyllä music.mp3');  
+        einariImage.style.display = 'none';  // Piilotetaan Einari
+        return playAudio('kyllä music.mp3', true);  // Soitetaan KYLLÄ-musiikki
     } else {
-        document.body.style.backgroundColor = "red";  // Taustaväri punaiseksi, jos hakusanaa ei löytynyt
+        document.body.style.backgroundColor = "red";  // Taustaväri punaiseksi, jos ei löytynyt
         responseDiv.innerHTML = `<h1 class="no">EI</h1>`;  // Näytetään EI!
         kalleImage.style.display = 'none';  // Piilotetaan Kalle
         einariImage.style.display = 'block';  // Näytetään Einari
-        playAudio('ei music.mp3');  
-
+        return playAudio('ei music.mp3', true);  // Soitetaan EI-musiikki
     }
 };
 
-// Alustetaan äänen toisto, mutta pidetään mykistettynä
+let audio = setResponse(found);
 
-
-// MuteButtonin toiminnallisuus
-muteButton.addEventListener('click', () => {
-    if (!isPlaying) {
-        // Aloita musiikin soitto ensimmäisen klikkauksen yhteydessä
-        audio.play();
-        isPlaying = true;
-    }
-    if (isMuted) {
-        audio.muted = false; // Poista mykistys
-        muteButton.textContent = '🔊';
-    } else {
-        audio.muted = true; // Mykistä
-        muteButton.textContent = '🔇';
-    }
-    isMuted = !isMuted; // Vaihda mykistystila
-});
-
-// Käynnistetään vastaus aluksi oletusarvoisilla asetuksilla
-setResponse(found);
+    
