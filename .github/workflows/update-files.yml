@@ -3,7 +3,6 @@ name: Päivitä tiedostot
 on:
   schedule:
     - cron: "* * * * *"
-  workflow_dispatch:
  
 
 jobs:
