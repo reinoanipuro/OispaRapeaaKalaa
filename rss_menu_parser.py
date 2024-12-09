@@ -101,7 +101,7 @@ const playAudio = (src) => {{
 const setResponse = (isFound) => {{
     if (isFound) {{
         document.body.style.backgroundColor = "green";  // Taustaväri vihreäksi, jos hakusana löytyi
-        responseDiv.innerHTML = `<h1 class="yes">KYLLÄ!</h1>`;  // Näytetään KYLLÄ!
+        responseDiv.innerHTML = `<h1 class="yes">KYLLÄ!!</h1>`;  // Näytetään KYLLÄ!
         kalleImage.style.display = 'block';  // Näytetään Kalle
         einariImage.style.display = 'none'; // Piilotetaan Einari
         playAudio('kyllä music.mp3');  
