@@ -79,7 +79,7 @@ footer {
     text-align: center;
     padding: 15px 0;
     font-size: 0.9rem;
-    position: absolute;
+    position: static;
     bottom: 0;
     width: 100%;
 }
