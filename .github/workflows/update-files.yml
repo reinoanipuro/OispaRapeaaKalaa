@@ -2,7 +2,7 @@ name: Päivitä tiedostot
 
 on:
   schedule:
-    - cron: "* * * * *"
+    - cron: "* 16 * * *"
  
 
 jobs:
