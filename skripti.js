@@ -1,5 +1,5 @@
         
-let found = false;
+let found = true;
 
 
 // Alustetaan muuttujat
