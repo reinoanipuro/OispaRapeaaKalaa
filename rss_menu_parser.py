@@ -12,7 +12,7 @@ rss_urls = [
 ]
 
 # Määritellään avainsanat, joita etsitään
-keywords = ["rapeaa kalaa", "rapeita kalapaloja", "rapeaa yrttikalaa", "rapeaa seitifilettä", "rapeita kalapuikkoja"]
+keywords = ["rapeaa kalaa", "rapeita kalapaloja", "rapeaa yrttikalaa", "rapeaa seitifilettä", "rapeita kalapuikkoja", "rapeaa siemenpaneroitua kalaa"]
 
 # Muuttuja, joka kertoo löytyykö hakusanoja
 found = False
