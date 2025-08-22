@@ -4,11 +4,11 @@ from urllib.parse import urlparse
 
 # RSS-syötteen URL
 rss_urls = [
-    "https://www.unica.fi/modules/MenuRss/MenuRss/CurrentDay?costNumber=1985&language=fi", # Delica
-    "https://www.unica.fi/modules/MenuRss/MenuRss/CurrentDay?costNumber=1920&language=fi", # Assarin Ullakko
-    "https://www.unica.fi/modules/MenuRss/MenuRss/CurrentDay?costNumber=2000&language=fi", # Linus
-    "https://www.unica.fi/modules/MenuRss/MenuRss/CurrentDay?costNumber=1935&language=fi", # Lemminkäinen
-    "https://www.unica.fi/modules/MenuRss/MenuRss/CurrentDay?costNumber=1900&language=fi" # Kisälli
+    "https://www.unica.fi/menuapi/feed/rss/current-day?costNumber=1985&language=fi", # Delica
+    "https://www.unica.fi/menuapi/feed/rss/current-day?costNumber=1920&language=fi", # Assarin Ullakko
+    "https://www.unica.fi/menuapi/feed/rss/current-day?costNumber=2000&language=fi", # Linus
+    "https://www.unica.fi/menuapi/feed/rss/current-day?costNumber=1935&language=fi", # Lemminkäinen
+    "https://www.unica.fi/menuapi/feed/rss/current-day?costNumber=1900&language=fi" # Kisälli
 ]
 
 # Määritellään avainsanat, joita etsitään
